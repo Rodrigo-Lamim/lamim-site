@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forno Brastemp BO360 apaga ao ligar o aquecimento | Lamim</title>
+  <meta name="description" content="Forno elétrico de embutir Brastemp Ative BO360 apagando inteiro, display junto, segundos depois de ligar o aquecimento, e voltando sozinho. O multímetro mostrou que o defeito estava antes do forno.">
+  <meta name="theme-color" content="#17110d">
+  <meta property="og:title" content="O forno que apagava sozinho">
+  <meta property="og:description" content="Brastemp BO360 apagando ao aquecer: a medição de tensão mostrou que o defeito não estava no forno.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <a class="marca-pequena" href="index.html">Lamim</a>
+    <a class="sintonia" href="index.html#tecnologia">Tecnologia <b>36,0</b></a>
+  </header>
+
+  <main class="caderno" id="conteudo">
+    <h1>O forno que apagava sozinho</h1>
+    <p class="linha-fina">Brastemp Ative BO360, 220 V. Bastava ligar o aquecimento para o forno apagar inteiro, display junto, e voltar sozinho segundos depois. Tudo indicava a placa. O multímetro discordou.</p>
+    <ul class="ficha-rapida">
+      <li><strong>Novembro de 2026</strong></li>
+      <li><span class="status">Resolvido com um disjuntor novo</span></li>
+      <li><strong>Ferramenta:</strong> multímetro</li>
+    </ul>
+
+    <section class="nota" aria-labelledby="perigo-forno">
+      <h2 id="perigo-forno">Eletricidade não perdoa</h2>
+      <p>Medir com a rede ligada e mexer no quadro de energia são serviços perigosos. Se você não tem experiência, chame um eletricista. Antes de soltar qualquer fio, desligue o disjuntor geral: desligar só o do forno não basta, porque o lado de cima dele continua energizado.</p>
+    </section>
+
+    <section class="resumo" aria-labelledby="resumo-forno">
+      <h2 id="resumo-forno">Em resumo</h2>
+      <p>A suspeita óbvia era a fonte da placa do timer. Mas, medindo na entrada do forno, a tensão estava firme em 216 a 219 V e despencava até zero assim que o aquecimento ligava. A energia deixava de chegar ao forno. O defeito estava antes dele, na instalação, e os testes apontaram para o próprio disjuntor, mesmo sem nenhum sinal por fora. Um disjuntor novo resolveu.</p>
+    </section>
+
+    <h2>O sintoma</h2>
+    <p>Com o forno na tomada, tudo normal e o display aceso. Ao girar os botões para aquecer, uns três segundos depois o forno apagava completamente, inclusive o display. Voltando os botões para desligado, em alguns segundos o display acendia de novo, como se nada tivesse acontecido.</p>
+    <p>Só com a lâmpada ligada, o forno passava de um minuto funcionando, com a lâmpada e a ventoinha de cima normais. Em todas as funções de aquecimento, apagava. Deixando os botões ligados, ele apagava e voltava sozinho algumas vezes, e em um desses momentos apagado ouvi vários estalos parecidos com relé batendo, sem ritmo.</p>
+    <p>Tomada, cabo, bornes e fios atrás do forno estavam com aparência perfeita: nada escurecido, derretido ou quente.</p>
+
+    <h2>A primeira suspeita: a placa do timer</h2>
+    <p>A placa do display e do timer tira a energia dela da rede por meio de um capacitor, e esse tipo de capacitor perde capacidade com os anos. É um defeito clássico: a fonte ainda segura o display aceso, mas não aguenta quando o relé arma, a tensão cai e a placa reinicia. O relé batendo e o liga e desliga combinavam com isso.</p>
+    <p>Mas havia um detalhe incômodo: só a lâmpada e a ventoinha não derrubavam nada. O forno só apagava quando a resistência entrava, puxando uns 13 a 14 A. O gatilho era a corrente da resistência, e isso aponta para outra direção: um mau contato em algum ponto do caminho dessa corrente, que derruba a tensão quando a carga é alta.</p>
+
+    <h2>O teste que decidiu</h2>
+    <p>Para separar uma coisa da outra, medi a tensão na entrada do forno antes e durante a tentativa de ligar, filmando o visor do multímetro.</p>
+
+    <figure class="grafico">
+      <svg viewBox="0 0 640 250" role="img" aria-labelledby="grafico-titulo grafico-desc">
+        <title id="grafico-titulo">Tensão na entrada do forno ao ligar o aquecimento</title>
+        <desc id="grafico-desc">Antes de ligar, entre 216 e 219 volts. Ao ligar o aquecimento, 208 volts, depois 20 volts e, por fim, zero.</desc>
+        <line class="grade" x1="70" y1="58" x2="620" y2="58"/>
+        <line class="grade" x1="70" y1="96" x2="620" y2="96"/>
+        <line class="grade" x1="70" y1="134" x2="620" y2="134"/>
+        <line class="grade" x1="70" y1="172" x2="620" y2="172"/>
+        <line class="eixo" x1="70" y1="210" x2="620" y2="210"/>
+        <text x="60" y="214" text-anchor="end">0 V</text>
+        <text x="60" y="176" text-anchor="end">50</text>
+        <text x="60" y="138" text-anchor="end">100</text>
+        <text x="60" y="100" text-anchor="end">150</text>
+        <text x="60" y="62" text-anchor="end">200</text>
+        <polyline class="serie" points="130,45 290,52 450,195 580,210"/>
+        <circle class="ponto" cx="130" cy="45" r="5"/>
+        <circle class="ponto" cx="290" cy="52" r="5"/>
+        <circle class="ponto" cx="450" cy="195" r="5"/>
+        <circle class="ponto zero" cx="580" cy="210" r="6"/>
+        <text class="valor" x="130" y="28" text-anchor="middle">216 a 219 V</text>
+        <text class="valor" x="290" y="35" text-anchor="middle">208 V</text>
+        <text class="valor" x="468" y="183">20 V</text>
+        <text class="valor zero" x="580" y="196" text-anchor="middle">0 V</text>
+        <text x="130" y="236" text-anchor="middle">Antes de ligar</text>
+        <text x="290" y="236" text-anchor="middle">Ao ligar</text>
+        <text x="450" y="236" text-anchor="middle">Logo depois</text>
+        <text x="580" y="236" text-anchor="middle">Apagou</text>
+      </svg>
+      <figcaption>O que o multímetro mostrou na entrada do forno, do momento em que girei o botão até o forno apagar.</figcaption>
+    </figure>
+
+    <p>Zero na entrada do forno quer dizer que a energia deixou de chegar até ele. O display apaga porque fica sem alimentação, e o relé batendo era a placa recebendo uma energia que ia e voltava. A placa estava inocente, e os capacitores ficaram na loja.</p>
+
+    <h2>No quadro de energia</h2>
+    <p>Algo que corta a energia e religa sozinho não é um disjuntor comum desarmando, porque esse só volta quando alguém religa na mão. No meu quadro, além dos disjuntores, havia DPS e um interruptor diferencial (IDR). Nenhum dos dois desliga e religa sozinho, então saíram da lista.</p>
+    <p>Sobrou a explicação do mau contato: uma resistência alta em algum ponto do circuito, que passa despercebida sem carga e derruba a tensão quando a resistência do forno puxa corrente. Segui testando, e os testes apontaram com força para o próprio disjuntor do forno, mesmo sem nenhum defeito aparente. Contato interno gasto é um defeito comum em disjuntor e não aparece por fora.</p>
+
+    <h2>A troca</h2>
+    <ul>
+      <li><strong>Igual ao atual:</strong> mesma corrente, mesmo número de polos e mesma curva.</li>
+      <li><strong>Nunca maior:</strong> a corrente do disjuntor é escolhida pela bitola do fio. Um disjuntor maior deixa de proteger a fiação.</li>
+      <li><strong>Sem energia:</strong> disjuntor geral desligado e o multímetro confirmando que não há tensão antes de soltar os fios.</li>
+      <li><strong>Bem apertado:</strong> fios encaixados até o fundo do borne e parafusos firmes. Vale olhar se as pontas dos fios estão escurecidas ou com o cobre oxidado.</li>
+      <li><strong>Teste de novo:</strong> com o disjuntor novo, repetir a medição. A tensão no forno deve ficar estável com a resistência ligada, caindo no máximo alguns volts.</li>
+    </ul>
+
+    <h2>O disjuntor novo</h2>
+    <figure class="foto-texto retrato">
+  <a href="fotos/forno-disjuntor-novo-1280.jpg"><img src="fotos/forno-disjuntor-novo-800.jpg" srcset="fotos/forno-disjuntor-novo-800.jpg 800w, fotos/forno-disjuntor-novo-1280.jpg 960w" sizes="(max-width: 26rem) 100vw, 24rem" width="960" height="1280" alt="Mão encaixando os fios num disjuntor novo, no meio de uma fileira de disjuntores do quadro" loading="lazy" decoding="async"></a>
+  <figcaption>O disjuntor novo entrando no quadro.</figcaption>
+</figure>
+    <p>Troquei o disjuntor no dia seguinte, e ficou tudo normal. O forno voltou a aquecer sem apagar.</p>
+
+    <h2>O que fica deste conserto</h2>
+    <ul>
+      <li>Medir antes de comprar peça. A medição de tensão poupou a troca de uma placa que estava boa.</li>
+      <li>Aparelho que desliga e volta sozinho pode estar com o defeito fora dele.</li>
+      <li>Disjuntor gasto por dentro não dá nenhum sinal por fora.</li>
+    </ul>
+
+    <nav class="volta" aria-label="Navegação">
+      <a href="index.html#tecnologia">Voltar ao receiver</a>
+    </nav>
+  </main>
+
+  <footer class="rodape">
+    <p>lamim.com.br, no ar desde 1999</p>
+    <p>Textos montados com a ajuda do Claude, a partir das minhas anotações.</p>
+  </footer>
+</body>
+</html>

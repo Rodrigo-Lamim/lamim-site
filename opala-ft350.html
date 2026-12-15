@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acerto da mistura na tela da FuelTech FT350 | Lamim</title>
+  <meta name="description" content="Como corrigi a mistura rica de um Opala turbo a álcool direto na tela da FuelTech FT350: marcha lenta pelo parafuso da borboleta, mapa principal na região de vácuo e mapa por rotação em giro baixo, com os valores de antes e depois.">
+  <meta name="theme-color" content="#17110d">
+  <meta property="og:title" content="Acerto da mistura na tela da FT350">
+  <meta property="og:description" content="Mistura rica em marcha lenta e carga leve, ajustada na tela da FT350, sem notebook.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <a class="marca-pequena" href="index.html">Lamim</a>
+    <a class="sintonia" href="index.html#carros">Carros <b>35,0</b></a>
+  </header>
+
+  <main class="caderno" id="conteudo">
+    <h1>Acerto da mistura na tela da FT350</h1>
+    <p class="linha-fina">Com os bicos limpos, o <a href="opala.html">Opala</a> parou de falhar, mas a mistura continuava rica em marcha lenta e em carga leve. Ajustei direto na tela da injeção, sem notebook, um ponto de cada vez.</p>
+    <ul class="ficha-rapida">
+      <li><strong>Outubro de 2026</strong></li>
+      <li><span class="status andamento">Em parte resolvido</span></li>
+      <li><strong>Injeção:</strong> FuelTech FT350</li>
+    </ul>
+
+    <section class="resumo" aria-labelledby="resumo-ft">
+      <h2 id="resumo-ft">Em resumo</h2>
+      <p>Com o motor quente, a lambda ficava em torno de 0,80 na marcha lenta. Subi a marcha lenta para uns 900 rpm no parafuso da borboleta, recalibrei o TPS e tirei combustível só onde o turbo não enche: na região de vácuo do mapa principal e em giro baixo no mapa por rotação. A marcha lenta ficou estável, com lambda entre 0,87 e 0,91. A hesitação nas aceleradas rápidas continua e agora parece ser de ignição.</p>
+    </section>
+
+    <section class="nota" aria-labelledby="aviso-ft">
+      <h2 id="aviso-ft">Estes números são do meu motor</h2>
+      <p>Valem para este conjunto: turbo, comando, bicos de 65 lb/h e álcool. Não copie para outro carro. E ajuste com turbo cheio é no dinamômetro, com preparador: mistura pobre sob pressão quebra motor.</p>
+    </section>
+
+    <h2>Antes de mexer</h2>
+    <ul>
+      <li>Copiar o ajuste atual para uma posição livre no Gerenciador de Ajustes, para poder voltar se algo der errado.</li>
+      <li>Fotografar cada tela antes de alterar.</li>
+      <li>Se a FT pedir senha, é o Ajuste de Proteção, que o preparador pode ter ativado. Sem a senha não dá para seguir.</li>
+    </ul>
+
+    <h2>As regras que segui</h2>
+    <ol>
+      <li>Uma mudança por vez, pequena, e uns 15 segundos observando a lambda antes da próxima.</li>
+      <li>Mexer só em marcha lenta e carga leve, onde o MAP é negativo. A região de turbo fica para o dinamômetro.</li>
+      <li>Nada de Ajuste Rápido do Mapa Principal: ele mexe no mapa inteiro, inclusive na região de turbo.</li>
+    </ol>
+
+    <h2>Marcha lenta: quem manda é o ar</h2>
+    <p>Na FT350, a rotação da marcha lenta é definida pela quantidade de ar, no parafuso de batente da borboleta. A injeção não tem como pedir mais rotação abrindo ar. Com o comando bravo, o vácuo em marcha lenta oscila, e cada oscilação muda a injeção pelo mapa. Subir um pouco a rotação costuma estabilizar o vácuo.</p>
+    <ol>
+      <li>Marcar a posição original do parafuso com caneta e contar as voltas, para sempre poder voltar.</li>
+      <li>Subir a marcha lenta para perto de 900 rpm.</li>
+      <li>Recalibrar o TPS na FT, para ela continuar reconhecendo a borboleta fechada como 0%.</li>
+    </ol>
+    <p>O Controle de Lenta por Ponto ficou desligado. Resultado: marcha lenta estável, com lambda entre 0,87 e 0,91.</p>
+
+    <h2>Mapa principal, só na região de vácuo</h2>
+    <p>O mapa principal da FT350 deste carro é do tipo Turbo por MAP, com pontos a cada 0,10 bar. Mexi só nos pontos de vácuo, onde o motor trabalha em marcha lenta e rodando leve.</p>
+    <div class="tabela">
+      <table>
+        <caption>Tempo de injeção por pressão no coletor (MAP). Valores deste motor.</caption>
+        <thead>
+          <tr><th scope="col">MAP</th><th scope="col">Antes</th><th scope="col">Depois</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">-0,50 bar</th><td>2,44 ms</td><td class="mudou">2,36 ms</td></tr>
+          <tr><th scope="row">-0,40 bar</th><td>2,88 ms</td><td class="mudou">2,72 ms</td></tr>
+          <tr><th scope="row">-0,30 bar</th><td>3,68 ms</td><td class="mudou">3,52 ms</td></tr>
+          <tr><th scope="row">-0,20 bar</th><td>4,44 ms</td><td class="mudou">4,32 ms</td></tr>
+          <tr><th scope="row">0,00 bar em diante</th><td class="igual">sem mudança</td><td class="igual">sem mudança</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Mapa por rotação, só em giro baixo</h2>
+    <p>Mesmo sem correção nenhuma entre 1.000 e 1.800 rpm, a mistura ficava entre 0,80 e 0,82 nessa faixa. O motor pedia menos combustível ali, então a correção tinha que ser negativa.</p>
+    <div class="tabela">
+      <table>
+        <caption>Correção da injeção por rotação. Valores deste motor.</caption>
+        <thead>
+          <tr><th scope="col">Rotação</th><th scope="col">Antes</th><th scope="col">Depois</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">1.400 rpm</th><td>0%</td><td class="mudou">-5%</td></tr>
+          <tr><th scope="row">1.600 rpm</th><td>0%</td><td class="mudou">-7%</td></tr>
+          <tr><th scope="row">1.800 rpm</th><td>0%</td><td class="mudou">-4%</td></tr>
+          <tr><th scope="row">2.000 rpm</th><td>+2%</td><td class="mudou">0%</td></tr>
+          <tr><th scope="row">2.200 rpm em diante</th><td class="igual">+4% a +9%</td><td class="igual">sem mudança</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Por que não mexi de 2.200 rpm para cima:</strong> esse mapa vale para todas as cargas, inclusive com turbo cheio. Tirar combustível ali empobreceria também a região de pressão naquela rotação, justamente onde não pode faltar. Abaixo de 2.000 rpm o turbo praticamente não enche, e o risco é baixo.</p>
+
+    <h2>Injeção rápida: não era isso</h2>
+    <p>Nas aceleradas rápidas saindo da marcha lenta, e nas retomadas entre 1.200 e 1.900 rpm, o carro hesita e quase apaga, com a lambda pulando para 1,1 a 1,9. Parecia falta de combustível, então testei a injeção rápida por TPS: baixei o Pulso Total de 50% para 40% e subi o Pulso Máximo de 2,16 ms até 3,50 ms.</p>
+    <p>Não melhorou nada, e o escapamento passou a cheirar mais a álcool. Desfiz o teste. Mais combustível não resolver é uma pista: a suspeita agora é falha de ignição sob carga repentina.</p>
+
+    <h2>O que ficou para depois</h2>
+    <ul>
+      <li>A hesitação nas aceleradas rápidas, investigando a ignição: folga e modelo das velas, tempo de carga das bobinas e o mapa de ignição em giro baixo.</li>
+      <li>O enriquecimento de aquecimento, na Correção da Injeção por Temperatura do Motor. Na partida a frio a lambda chega a 0,72 antes de assentar.</li>
+      <li>A mistura um pouco pobre com o turbo começando a encher, perto de 0,96 a 0,97. Até acertar no dinamômetro, nada de pressão de turbo sustentada.</li>
+    </ul>
+
+    <nav class="volta" aria-label="Navegação">
+      <a href="opala.html">Ficha do Opala</a>
+      <a href="opala-bicos.html">Caderno anterior: o embolado que era bico sujo</a>
+    </nav>
+  </main>
+
+  <footer class="rodape">
+    <p>lamim.com.br, no ar desde 1999</p>
+    <p>Textos montados com a ajuda do Claude, a partir das minhas anotações.</p>
+  </footer>
+</body>
+</html>

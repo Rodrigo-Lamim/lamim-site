@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lamim: caderno de oficina</title>
+  <meta name="description" content="Caderno de oficina do Rodrigo Lamim: consertos, ajustes e descobertas em tecnologia, carros e música.">
+  <meta name="theme-color" content="#17110d">
+  <meta property="og:title" content="Lamim: caderno de oficina">
+  <meta property="og:description" content="Consertos, ajustes e descobertas em tecnologia, carros e música.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lamim.com.br/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/receiver.js" defer></script>
+</head>
+<body class="capa">
+  <a class="pular" href="#programacao">Pular para as estações</a>
+
+  <main class="sala">
+    <div class="gabinete">
+      <div class="painel">
+        <div class="painel-topo">
+          <h1 class="marca">Lamim</h1>
+          <span class="ligado">Ligado</span>
+        </div>
+
+        <div class="mostrador" aria-hidden="true">
+          <div class="trilho">
+            <div class="numeros">
+              <span style="left:0%">0</span>
+              <span class="impar" style="left:10%">10</span>
+              <span style="left:20%">20</span>
+              <span class="impar" style="left:30%">30</span>
+              <span style="left:40%">40</span>
+              <span class="impar" style="left:50%">50</span>
+              <span style="left:60%">60</span>
+              <span class="impar" style="left:70%">70</span>
+              <span style="left:80%">80</span>
+              <span class="impar" style="left:90%">90</span>
+              <span style="left:100%">100</span>
+            </div>
+            <div class="reguas"></div>
+            <div class="estacoes"></div>
+            <div class="ponteiro"></div>
+          </div>
+        </div>
+
+        <div class="controles">
+          <div class="faixas" role="group" aria-label="Escolha a faixa">
+            <button type="button" class="faixa" data-faixa="tecnologia" aria-pressed="false">Tecnologia</button>
+            <button type="button" class="faixa" data-faixa="carros" aria-pressed="true">Carros</button>
+            <button type="button" class="faixa" data-faixa="musica" aria-pressed="false">Música</button>
+          </div>
+          <div class="sinal" aria-hidden="true">
+            <svg viewBox="0 0 120 70" role="presentation">
+              <rect class="vidro-medidor" x="4" y="2" width="112" height="64" rx="5"/>
+              <g class="escala-medidor">
+                <line x1="27.2" y1="35.1" x2="21.5" y2="31.0"/>
+                <line x1="29.6" y1="27.6" x2="26.8" y2="24.8"/>
+                <line x1="37.1" y1="25.2" x2="33.0" y2="19.5"/>
+                <line x1="41.8" y1="19.0" x2="40.1" y2="15.4"/>
+                <line x1="49.6" y1="19.4" x2="47.8" y2="12.6"/>
+                <line x1="56.3" y1="15.2" x2="55.9" y2="11.2"/>
+                <line x1="63.5" y1="18.2" x2="64.1" y2="11.2"/>
+                <line x1="71.1" y1="16.5" x2="72.2" y2="12.6"/>
+                <line x1="76.9" y1="21.7" x2="79.9" y2="15.4"/>
+                <line x1="84.7" y1="22.8" x2="87.0" y2="19.5"/>
+                <line x1="88.3" y1="29.7" x2="93.2" y2="24.8"/>
+                <path d="M21.5 31.0 A47 47 0 0 1 93.2 24.8" fill="none"/>
+              </g>
+              <line class="agulha" x1="60" y1="58" x2="60" y2="16"/>
+              <circle cx="60" cy="58" r="3.2" fill="#3a3027"/>
+            </svg>
+            <span class="rotulo-medidor">Sinal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="apresentacao">Meu caderno de oficina: os consertos, ajustes e descobertas de uma vida dividida entre tecnologia, carros e música. Escolha uma faixa no receiver para sintonizar.</p>
+
+    <nav class="programacao" id="programacao" aria-label="Estações">
+      <section class="banda" data-faixa="carros" aria-labelledby="banda-carros">
+        <h2 id="banda-carros">Carros</h2>
+        <ul class="lista-estacoes">
+          <li>
+            <a class="estacao" href="opala.html" data-freq="86" data-curto="Opala 86">
+              <span class="freq">86,0</span>
+              <span class="nome">Opala Comodoro 86 turbo</span>
+              <span class="desc">A ficha do carro e tudo o que já foi feito nele desde 2023.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="opala-comando.html" data-freq="24" data-curto="Comando">
+              <span class="freq">24,0</span>
+              <span class="nome">A saga do comando</span>
+              <span class="desc">Seis meses de oficina para trocar um comando gasto. Janeiro a julho de 2024.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="opala-bicos.html" data-freq="65" data-curto="Bicos">
+              <span class="freq">65,0</span>
+              <span class="nome">O embolado que era bico sujo</span>
+              <span class="desc">Falha no cilindro 3 depois da troca da junta do cabeçote. Setembro de 2026.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="opala-ft350.html" data-freq="35" data-curto="FT350">
+              <span class="freq">35,0</span>
+              <span class="nome">Acerto da mistura na tela da FT350</span>
+              <span class="desc">Marcha lenta e carga leve ajustadas sem notebook. Outubro de 2026.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="radar.html" data-freq="99.9" data-curto="Radar">
+              <span class="freq">99,9</span>
+              <span class="nome">Radar de lançamentos</span>
+              <span class="desc">Carros novos mundo afora, uma edição por mês. Edição de dezembro de 2026.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="banda" data-faixa="tecnologia" aria-labelledby="banda-tecnologia">
+        <h2 id="banda-tecnologia">Tecnologia</h2>
+        <ul class="lista-estacoes">
+          <li>
+            <a class="estacao" href="forno-bo360.html" data-freq="36" data-curto="Forno">
+              <span class="freq">36,0</span>
+              <span class="nome">O forno que apagava sozinho</span>
+              <span class="desc">Brastemp BO360: o multímetro mostrou que o defeito não estava no forno. Resolvido com um disjuntor novo.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="consertos.html#oneplus" data-freq="7" data-curto="OnePlus">
+              <span class="freq">7,0</span>
+              <span class="nome">A câmera que sobe e desce</span>
+              <span class="desc">OnePlus 7T Pro com a câmera de selfie trocada em casa. Novembro de 2025.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="consertos.html#parafusadeira" data-freq="72.4" data-curto="Parafusadeira">
+              <span class="freq">72,4</span>
+              <span class="nome">Parafusadeira com bateria nova</span>
+              <span class="desc">Black &amp; Decker: trocar a bateria saiu melhor do que comprar outra. Julho de 2024.</span>
+            </a>
+          </li>
+          <li>
+            <a class="estacao" href="consertos.html#dell" data-freq="51.2" data-curto="Notebook">
+              <span class="freq">51,2</span>
+              <span class="nome">Notebook Dell desmontado</span>
+              <span class="desc">Teclado e bateria novos. Setembro de 2021.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="banda" data-faixa="musica" aria-labelledby="banda-musica">
+        <h2 id="banda-musica">Música</h2>
+        <ul class="lista-estacoes">
+          <li>
+            <a class="estacao" href="receiver-gradiente.html" data-freq="30" data-curto="Gradiente">
+              <span class="freq">30,0</span>
+              <span class="nome">Receiver Gradiente DPR-300</span>
+              <span class="desc">As chaves das caixas A e B, trocadas com ferro de solda. Outubro de 2023.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </nav>
+  </main>
+
+  <footer class="rodape">
+    <p>lamim.com.br, no ar desde 1999</p>
+    <p>Textos montados com a ajuda do Claude, a partir das minhas anotações.</p>
+  </footer>
+</body>
+</html>
