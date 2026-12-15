@@ -828,3 +828,8 @@ a.estacao:hover .freq { text-shadow: 0 0 10px rgba(241, 167, 60, 0.6); }
 
 /* tabelas de texto, sem números: tudo alinhado à esquerda */
 .tabela.texto th, .tabela.texto td { text-align: left; vertical-align: top; }
+
+/* Foto de divulgação no Radar: proporção fixa para a página não pular enquanto carrega */
+.foto-lancamento { margin: 0 0 1rem; }
+.foto-lancamento img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #0c0907; border-radius: 3px; }
+.foto-lancamento figcaption { margin-top: 0.4rem; font-family: var(--fonte-painel); font-size: 0.8rem; color: var(--creme-3); }
