@@ -258,6 +258,12 @@ a:hover { color: var(--creme); }
 }
 .marca-estacao.linha-2 { padding-top: 2rem; }
 .marca-estacao.linha-2::before { height: 1.8rem; }
+.marca-estacao.linha-3 { padding-top: 3.25rem; }
+.marca-estacao.linha-3::before { height: 3.05rem; }
+.marca-estacao.na-esquerda { transform: none; }
+.marca-estacao.na-esquerda::before { left: 0; }
+.marca-estacao.na-direita { transform: translateX(-100%); }
+.marca-estacao.na-direita::before { left: 100%; }
 .marca-estacao.no-ar,
 .marca-estacao:hover { color: var(--ambar-vivo); }
 .marca-estacao.fora-do-ar { color: var(--creme-3); }
@@ -755,10 +761,9 @@ a.estacao:hover .freq { text-shadow: 0 0 10px rgba(241, 167, 60, 0.6); }
 /* ---------- Telas pequenas ---------- */
 @media (max-width: 40rem) {
   .numeros .impar { display: none; }
-  .marca-estacao, .marca-estacao.linha-2 { font-size: 0; padding-top: 0.6rem; }
-  .marca-estacao::before { height: 0.7rem; width: 2px; margin-left: -1px; background: var(--ambar); }
+  .marca-estacao { font-size: 0.68rem; font-stretch: 88%; }
   .controles { align-items: center; }
-  .faixa { min-width: 0; flex: 1 1 0; padding: 1.05rem 0.3rem 0.55rem; font-size: 0.84rem; font-stretch: 92%; }
+  .faixa { min-width: 0; flex: 1 1 0; padding: 1.05rem 0.25rem 0.55rem; font-size: 0.78rem; font-stretch: 85%; }
   .faixas { flex: 1 1 auto; flex-wrap: nowrap; }
   .sinal { width: 4.6rem; }
   .sinal .rotulo-medidor { display: none; }

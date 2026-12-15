@@ -55,23 +55,31 @@
     afastarRotulos();
   }
 
-  // Quando dois nomes ficam perto demais no mostrador, o de frequência maior desce uma linha.
+  // Quando dois nomes ficam perto demais no mostrador, o de frequência maior desce uma linha
+  // (até três). Nomes que passariam da borda do mostrador encostam nela.
   function afastarRotulos() {
     var marcas = Array.prototype.slice.call(camada.children);
-    marcas.forEach(function (m) { m.classList.remove("linha-2"); });
+    marcas.forEach(function (m) { m.classList.remove("linha-2", "linha-3", "na-esquerda", "na-direita"); });
+    var caixa = camada.getBoundingClientRect();
+    marcas.forEach(function (m) {
+      var r = m.getBoundingClientRect();
+      if (r.left < caixa.left) m.classList.add("na-esquerda");
+      else if (r.right > caixa.right) m.classList.add("na-direita");
+    });
     marcas.sort(function (a, b) { return Number(a.dataset.freq) - Number(b.dataset.freq); });
-    var fimLinha1 = -Infinity;
+    var fins = [-Infinity, -Infinity, -Infinity];
     marcas.forEach(function (m) {
       var r = m.getBoundingClientRect();
       if (r.width === 0) return;
-      if (r.left < fimLinha1 + 6) {
-        m.classList.add("linha-2");
-      } else {
-        fimLinha1 = r.right;
-      }
+      var linha = 0;
+      while (linha < 2 && r.left < fins[linha] + 6) linha++;
+      if (linha === 1) m.classList.add("linha-2");
+      if (linha === 2) m.classList.add("linha-3");
+      fins[linha] = r.right;
     });
   }
   window.addEventListener("resize", afastarRotulos);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(afastarRotulos);
 
   function escolher(nome, atualizarEndereco) {
     if (faixasValidas.indexOf(nome) === -1) nome = faixaPadrao;
