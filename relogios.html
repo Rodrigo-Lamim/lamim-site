@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Três relógios de quartzo com bateria vazada: diagnóstico | Lamim</title>
+  <meta name="description" content="Três relógios de quartzo parados há dez anos, dois com bateria vazada: por que o álcool isopropílico não limpa o vazamento, como medir bobina com multímetro, o All Reset do Miyota CP00 e a troca de movimento de um Miyota 0S20.">
+  <meta name="theme-color" content="#17110d">
+  <meta property="og:title" content="A saga dos relógios antigos">
+  <meta property="og:description" content="Três relógios de quartzo, dois com bateria vazada, e o que cada um ensinou.">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+  <header class="topo">
+    <a class="marca-pequena" href="index.html">Lamim</a>
+    <a class="sintonia" href="index.html#tecnologia">Tecnologia <b>39,5</b></a>
+  </header>
+
+  <main class="caderno" id="conteudo">
+    <h1>A saga dos relógios antigos</h1>
+    <p class="linha-fina">Três relógios de quartzo parados havia uns dez anos, dois deles com a bateria vazada. Um voltou a andar, um anda pela metade e um precisa de coração novo.</p>
+    <ul class="ficha-rapida">
+      <li><strong>2026</strong></li>
+      <li><span class="status andamento">Em andamento</span></li>
+      <li><strong>Ferramentas:</strong> multímetro Minipa ET-1001 e muita paciência</li>
+    </ul>
+
+    <figure class="capa-foto">
+  <a href="fotos/relogio-maquina-1280.jpg"><img src="fotos/relogio-maquina-800.jpg" srcset="fotos/relogio-maquina-800.jpg 800w, fotos/relogio-maquina-1280.jpg 960w" sizes="(max-width: 44rem) 100vw, 42rem" width="960" height="1280" alt="Relógio cronógrafo aberto, com a máquina, a pilha e três bobinas de cobre à mostra" loading="lazy" decoding="async"></a>
+  <figcaption>O cronógrafo SII aberto. As três bobinas de cobre são os três motores.</figcaption>
+</figure>
+
+    <section class="resumo" aria-labelledby="resumo-relogios">
+      <h2 id="resumo-relogios">O placar</h2>
+      <div class="tabela">
+        <table>
+          <thead><tr><th scope="col">Relógio</th><th scope="col">Máquina</th><th scope="col">Situação</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cronógrafo SII</th><td>SII, calibre não identificado</td><td class="mudou">Funcionando</td></tr>
+            <tr><th scope="row">Technos ana-digi</th><td>Miyota CP00</td><td>Ponteiros andando, visor apagado</td></tr>
+            <tr><th scope="row">Cronógrafo BMW</th><td>Miyota 0S20</td><td class="igual">Máquina morta</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <h2>A lição da química</h2>
+    <p>A bateria de óxido de prata, quando vaza, solta hidróxido de potássio. Em contato com o ar ele vira carbonato de potássio, aquela crosta esbranquiçada. Nenhum dos dois dissolve em álcool isopropílico, que tira óleo e sujeira, mas não sal. Esse foi o erro do começo: limpar só com isopropílico deixa o sal no lugar. O que dissolve é água.</p>
+    <ol>
+      <li>Tirar a bateria e a presilha.</li>
+      <li>Água destilada com cotonete ou pincel fino, só nos pontos corroídos. Nunca mergulhar a máquina inteira.</li>
+      <li>Crosta teimosa em contato de aço ou latão: vinagre branco na ponta do cotonete, por poucos segundos, longe das bobinas, porque ácido ataca o fio de cobre.</li>
+      <li>Enxaguar com água destilada logo em seguida.</li>
+      <li>Raspar os contatos com caneta de fibra de vidro ou borracha branca. O filme de óxido que sobra é invisível e isola.</li>
+      <li>Álcool isopropílico 99,8% por último, só para tirar a água. O 70% não serve aqui.</li>
+      <li>Secar por muito tempo, com ar morno de longe ou horas em lugar seco.</li>
+    </ol>
+    <p>O detalhe que quase todo mundo pula: o líquido escorre por baixo do bloco do circuito, e limpar só por cima não resolve. A caixa também precisa ser limpa, senão o resíduo volta a atacar.</p>
+
+    <h2>Cronógrafo SII: a bobina que não estava rompida</h2>
+    <p>Depois da limpeza só com isopropílico e de um reset sem efeito, medi as três bobinas com o multímetro. Duas deram cerca de 1.500 ohms. A terceira não deu leitura nem na escala de 20 mil ohms, e o diagnóstico foi bobina rompida. O relógio ia para o relojoeiro quando voltou a funcionar sozinho.</p>
+    <p>Bobina rompida não se cura sozinha. O que pareceu circuito aberto era, muito provavelmente, um filme de óxido no ponto de contato, e alguma coisa mexida na limpeza refez o contato. Ainda falta testar os três contadores do cronógrafo, deixar rodando alguns dias e fazer a limpeza certa, com água.</p>
+
+    <section class="nota calma" aria-labelledby="multimetro">
+      <h3 id="multimetro">O que o multímetro ensinou</h3>
+      <ul>
+        <li>No Minipa ET-1001, um "1" sozinho na borda esquerda do visor quer dizer fora da escala, o mesmo que o "OL" de outros aparelhos. Não é o aparelho sem reação.</li>
+        <li>Bobina de motor de relógio costuma ficar entre 1,5 mil e 3 mil ohms. Na escala de 2.000, uma bobina boa de 2.400 ohms também mostra "1". A confirmação é na escala de 20 mil.</li>
+        <li>Ponta de prova comum é grossa demais para os pontos da bobina. Uma agulha de costura presa na ponta com fita resolve.</li>
+        <li>Pinça antiestática é feita para não conduzir. Para encostar um contato no outro, use um clipe de papel esticado.</li>
+        <li>Bateria que marca 1,55 V solta pode não entregar corrente com carga.</li>
+      </ul>
+    </section>
+
+    <h2>Technos ana-digi: o visor apagado</h2>
+    <p>Bateria nova, limpeza feita, e nada nos visores. A máquina, um Miyota CP00, tem um contato marcado AR, de All Reset, que reinicia o circuito depois da troca de bateria e é passo obrigatório nesse tipo de relógio. A primeira tentativa foi com a pinça, que não conduzia. A segunda, com clipe de papel, também não mostrou efeito.</p>
+    <p>A pista decisiva: os ponteiros estavam andando normalmente. Bateria, contatos, quartzo, circuito e motor estavam bons, e a falha ficava isolada nos visores de cristal líquido. O reset provavelmente funcionou, mas o sinal dele aparece justamente no visor.</p>
+    <p>O suspeito principal é o conector zebra, uma tirinha de borracha com camadas condutoras que liga a placa ao vidro do visor por pressão. É a única ligação da máquina que não é soldada, e por isso a primeira a sofrer com vazamento ou parafuso frouxo. Para limpar a zebra é preciso tirar ponteiros e mostrador. A alternativa é a assistência da Technos, chegando com o diagnóstico pronto.</p>
+
+    <h2>Cronógrafo BMW: trocar o coração</h2>
+    <p>Coroa na posição certa, limpeza feita, ponteiros parados. A máquina, um Miyota 0S20, morreu. O relógio tem valor afetivo, e o que não tem reposição é o mostrador. A máquina custa cerca de 30 dólares lá fora.</p>
+    <p>O plano é comprar um 0S20 novo com a data na posição de 4h30, nunca a versão Date 6, que põe a data às 6 horas e não casa com o furo do mostrador. Sendo o mesmo calibre, mostrador, ponteiros, coroa e caixa servem. Fica mais barato pagar o relojoeiro só pela transferência do mostrador e dos ponteiros.</p>
+    <p>Se eu mesmo fizer: a máquina morta vira bancada de treino para tirar e colocar ponteiros. E a armadilha é instalar os ponteiros do cronógrafo antes de zerar o mecanismo. O certo é zerar primeiro, puxando a coroa para a segunda posição e apertando o botão A até o ponteiro chegar ao zero, e só então encaixar cada ponteiro na marca zero dele.</p>
+
+    <h2>Uma ferramenta, dois relógios</h2>
+    <p>Abrir a zebra do Technos e trocar a máquina do BMW pedem as mesmas ferramentas: extrator e colocador de ponteiros, porta-máquina, pinça fina e lupa. Um investimento só atende os dois, com treino grátis na máquina morta.</p>
+
+    <p class="fontes">Fontes: <a href="https://miyotamovement.com/product/0S20/" rel="noopener">Miyota 0S20 (oficial)</a>, <a href="https://miyotamovement.com/uploads/product/product_QX8rSoeBcwxmDbzEO3.pdf" rel="noopener">manual do 0S20</a>, <a href="https://ranfft.org/caliber/11965-Miyota-CP00" rel="noopener">Miyota CP00 no Ranfft</a>, <a href="https://calibercorner.com/ac-reset/" rel="noopener">o que é AC Reset</a>.</p>
+
+    <nav class="volta" aria-label="Navegação">
+      <a href="index.html#tecnologia">Voltar ao receiver</a>
+      <a href="consertos.html">Pequenos consertos</a>
+    </nav>
+  </main>
+
+  <footer class="rodape">
+    <p>lamim.com.br, no ar desde 1999</p>
+    <p>Textos montados com a ajuda do Claude, a partir das minhas anotações.</p>
+  </footer>
+</body>
+</html>
