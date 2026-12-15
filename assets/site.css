@@ -256,6 +256,8 @@ a:hover { color: var(--creme); }
   height: 0.55rem;
   background: var(--creme-2);
 }
+.marca-estacao.linha-2 { padding-top: 2rem; }
+.marca-estacao.linha-2::before { height: 1.8rem; }
 .marca-estacao.no-ar,
 .marca-estacao:hover { color: var(--ambar-vivo); }
 .marca-estacao.fora-do-ar { color: var(--creme-3); }
@@ -753,7 +755,7 @@ a.estacao:hover .freq { text-shadow: 0 0 10px rgba(241, 167, 60, 0.6); }
 /* ---------- Telas pequenas ---------- */
 @media (max-width: 40rem) {
   .numeros .impar { display: none; }
-  .marca-estacao { font-size: 0; padding-top: 0.6rem; }
+  .marca-estacao, .marca-estacao.linha-2 { font-size: 0; padding-top: 0.6rem; }
   .marca-estacao::before { height: 0.7rem; width: 2px; margin-left: -1px; background: var(--ambar); }
   .controles { align-items: center; }
   .faixa { min-width: 0; flex: 1 1 0; padding: 1.05rem 0.3rem 0.55rem; font-size: 0.84rem; font-stretch: 92%; }

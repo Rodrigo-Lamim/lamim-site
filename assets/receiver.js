@@ -52,7 +52,26 @@
       marca.addEventListener("mouseenter", function () { sintonizar(freq); });
       camada.appendChild(marca);
     });
+    afastarRotulos();
   }
+
+  // Quando dois nomes ficam perto demais no mostrador, o de frequência maior desce uma linha.
+  function afastarRotulos() {
+    var marcas = Array.prototype.slice.call(camada.children);
+    marcas.forEach(function (m) { m.classList.remove("linha-2"); });
+    marcas.sort(function (a, b) { return Number(a.dataset.freq) - Number(b.dataset.freq); });
+    var fimLinha1 = -Infinity;
+    marcas.forEach(function (m) {
+      var r = m.getBoundingClientRect();
+      if (r.width === 0) return;
+      if (r.left < fimLinha1 + 6) {
+        m.classList.add("linha-2");
+      } else {
+        fimLinha1 = r.right;
+      }
+    });
+  }
+  window.addEventListener("resize", afastarRotulos);
 
   function escolher(nome, atualizarEndereco) {
     if (faixasValidas.indexOf(nome) === -1) nome = faixaPadrao;
