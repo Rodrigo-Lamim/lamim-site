@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Receiver Gradiente DPR-300: troca das chaves das caixas A e B | Lamim</title>
-  <meta name="description" content="Receiver Gradiente DPR-300, o mesmo Sherwood RV-5050: a troca das duas chaves que ligam as saídas de caixa A e B, soldadas na placa do seletor de caixas e fone.">
+  <title>Receiver Gradiente DPR-300: as chaves das caixas e o som abafado | Lamim</title>
+  <meta name="description" content="Receiver Gradiente DPR-300, o mesmo Sherwood RV-5050: a troca das chaves das caixas A e B e o diagnóstico do som abafado, que está no pré-amplificador.">
   <meta name="theme-color" content="#17110d">
   <meta property="og:title" content="Receiver Gradiente DPR-300">
-  <meta property="og:description" content="A troca das chaves das caixas A e B, com ferro de solda.">
+  <meta property="og:description" content="As chaves das caixas A e B e o diagnóstico do som abafado.">
   <meta property="og:type" content="article">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/site.css">
@@ -39,8 +39,66 @@
 </figure>
     </div>
 
-    <h2>Na bancada de novo</h2>
-    <p>Em 2026 o receiver voltou para a bancada com outro defeito. Esse ainda vai virar caderno.</p>
+    <h2>O som abafado</h2>
+    <ul class="ficha-rapida">
+      <li><strong>2026</strong></li>
+      <li><span class="status andamento">Em andamento</span></li>
+      <li><strong>Ferramentas:</strong> ouvido, analisador de espectro no celular e o manual de serviço</li>
+    </ul>
+    <p>Desta vez o defeito é de som. Na maior parte do tempo ele sai abafado e sem vida: faltam médios e agudos, o controle de agudos mal faz diferença e preciso subir o volume além do normal. Acontece nos dois canais e com qualquer fonte, CD ou rádio. Os modos SURROUND e CENTER não mudam nada.</p>
+    <p>O detalhe mais curioso é quando ele decide. O estado é escolhido no momento em que o aparelho liga e fica assim até desligar. Se liga bom, fica bom a noite toda. Depois de alguns dias parado, frio, costuma ligar bom. E ele nunca sai da tomada.</p>
+
+    <figure class="capa-foto">
+<a href="fotos/receiver-traseira-1280.jpg"><img src="fotos/receiver-traseira-800.jpg" srcset="fotos/receiver-traseira-800.jpg 800w, fotos/receiver-traseira-1280.jpg 1280w" sizes="(max-width: 44rem) 100vw, 42rem" width="1280" height="545" alt="Traseira do receiver Gradiente DPR-300 com muitos cabos ligados, os bornes de caixa e as pontes do PRE OUT e MAIN IN do canal FRONT" loading="lazy" decoding="async"></a>
+  <figcaption>A traseira. As pontes do FRONT, ao lado do seletor de voltagem, ligam o pré-amplificador ao amplificador de potência. Foi tirando elas que o defeito mudou de lugar.</figcaption>
+</figure>
+
+    <h3>O que já foi testado</h3>
+    <div class="tabela texto">
+      <table>
+        <thead><tr><th scope="col">Teste</th><th scope="col">Resultado</th><th scope="col">O que aprendi</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Trocar as caixas de lado</th><td>Nada mudou</td><td>O defeito vem antes das caixas</td></tr>
+          <tr><th scope="row">Tom de 8 kHz e ruído rosa</th><td>Os dois tweeters tocam</td><td>Nenhum tweeter queimado</td></tr>
+          <tr><th scope="row">Tirar, limpar e recolocar as pontes PRE OUT e MAIN IN</th><td>Tudo continuou ruim</td><td>Não é oxidação nas pontes</td></tr>
+          <tr><th scope="row">Música do celular direto no MAIN IN, sem as pontes</th><td class="mudou">Som excelente</td><td>Amplificador, caixas e cabos estão bons. O defeito está no pré-amplificador ou no controle</td></tr>
+          <tr><th scope="row">Ruído rosa pelo caminho normal e pelo MAIN IN</th><td>Curvas diferentes</td><td>Confirma que o pré mexe no som, mas a leitura com microfone de celular na sala é pouco precisa</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure class="foto-texto">
+<a href="fotos/receiver-espectro-1280.jpg"><img src="fotos/receiver-espectro-800.jpg" srcset="fotos/receiver-espectro-800.jpg 800w, fotos/receiver-espectro-1280.jpg 1159w" sizes="(max-width: 40rem) 100vw, 21rem" width="1159" height="1000" alt="Gráfico de espectro em tons de cinza, de 31 Hz a 16 kHz, com o grave bem mais alto que o resto e o nível caindo aos poucos até os agudos" loading="lazy" decoding="async"></a>
+  <figcaption>Uma das leituras com ruído rosa no celular. O grave fica muito acima do resto e a curva desce sem degrau até os agudos. Serve como pista, não como medição.</figcaption>
+</figure>
+
+    <h3>O RESET, do jeito certo</h3>
+    <p>No meio dos testes apertei o RESET com o aparelho ligado e tocando. O painel apagou e ele não ligou mais. Ficar dois minutos fora da tomada não adiantou. O manual do usuário diz o contrário: o RESET é feito com a tecla POWER desligada, com o aparelho na tomada, em repouso.</p>
+    <ol>
+      <li>Aparelho na tomada, POWER desligado.</li>
+      <li>Segurar o RESET por uns 10 segundos e soltar.</li>
+      <li>Apertar POWER.</li>
+    </ol>
+    <p>Assim ele voltou. As estações de rádio salvas se perdem e precisam ser gravadas de novo. Usei uma caneta de plástico para apertar, e o botão voltou sozinho, então não houve curto nem tecla presa. O episódio mostrou uma coisa útil: o microcontrolador tinha travado.</p>
+
+    <h3>As suspeitas</h3>
+    <p>A principal é o microcontrolador carregar uma configuração errada na hora de ligar. Pelo manual de serviço, ele é o IC201 (uPD78044AGF-152), na placa da frente, e é ele quem manda os comandos para os dois LC7821, os chips que fazem as comutações do áudio. Um técnico relatou num fórum um DPR-300 sem som em que esses chips não recebiam sinal do microcontrolador. É outro aparelho, com outro sintoma, então fica como pista.</p>
+    <p>A segunda é a alimentação do controle estar instável, por exemplo por um capacitor eletrolítico ressecado. Explicaria as duas coisas: o estado que muda a cada vez que liga e o travamento depois do RESET errado. Ainda não medi.</p>
+    <p>Descartadas ou enfraquecidas: oxidação nas pontes, e o modo Pro Logic mandando os médios para um canal central sem caixa. Esse último deixaria um degrau marcado no gráfico, e a curva desce sem degrau.</p>
+
+    <h3>Os próximos passos</h3>
+    <ol>
+      <li>Ouvir o som depois do RESET certo e ligar e desligar umas três vezes para ver se ele continua mudando.</li>
+      <li>Repetir o ruído rosa com o celular parado no mesmo lugar, mesmo volume, graves e agudos no centro: uma leitura pelo caminho normal e outra direto no MAIN IN.</li>
+      <li>Se o defeito voltar, ligar o TAPE 1 OUT no MAIN IN. Isso divide o pré-amplificador ao meio: se o som ficar bom, o problema está depois do seletor de entrada.</li>
+      <li>Abrir o aparelho e medir: continuidade dos fusíveis F301 a F305, a saída dos reguladores (o microcontrolador espera perto de 5 V) e a aparência dos eletrolíticos perto da alimentação do controle.</li>
+    </ol>
+    <section class="nota" aria-labelledby="cuidado-receiver">
+      <h3 id="cuidado-receiver">Antes de abrir</h3>
+      <p>Tirar da tomada e esperar alguns minutos, não encostar nos capacitores grandes da fonte, que guardam carga, e respeitar o trecho entre cabo de força, fusível e transformador, que trabalha com a tensão da tomada. E com o celular direto no MAIN IN o volume do receiver não controla mais nada, então sempre começar com o celular baixo.</p>
+    </section>
+
+    <p class="fontes">Fontes: <a href="https://archive.org/download/manual_RV5050R_SM_SHERWOOD_EN/RV5050R_SM_SHERWOOD_EN.pdf" rel="noopener">Manual de serviço do Sherwood RV-5050R</a>, <a href="https://www.electronica-pt.com/esquema/equipamentos/gradiente-dpr-300-32517/" rel="noopener">manual de serviço do Gradiente DPR-300</a>, <a href="https://pdfcoffee.com/gradiente-dpr-300-htb-300-manual-pdf-free.html" rel="noopener">manual do usuário do DPR-300 e HTB-300, com o RESET</a>, <a href="https://eletronica2002.forumeiros.com/t200206-receiver-digital-gradiente-dpr-300-sem-som" rel="noopener">relato de um DPR-300 sem som, no fórum Eletronica2002</a>, <a href="https://www.clubedohardware.com.br/forums/topic/649856-esquema-do-receiver-gradiente-dpr-300/" rel="noopener">esquema do DPR-300, no Clube do Hardware</a>.</p>
 
     <nav class="volta" aria-label="Navegação">
       <a href="index.html#musica">Voltar ao receiver</a>

@@ -823,3 +823,6 @@ a.estacao:hover .freq { text-shadow: 0 0 10px rgba(241, 167, 60, 0.6); }
   .galeria { grid-template-columns: minmax(0, 1fr); }
   .galeria.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
 }
+
+/* tabelas de texto, sem números: tudo alinhado à esquerda */
+.tabela.texto th, .tabela.texto td { text-align: left; vertical-align: top; }
